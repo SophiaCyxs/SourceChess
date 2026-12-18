@@ -1,0 +1,6 @@
+{
+  "name": "Grandmaster Sight",
+  "description": "Real-time Stockfish 19 WASM chess hint arrows, premove chains, and auto-move browser for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Grandmaster Sight</string>
+    <string name="brand_subtitle">Stockfish 19 WASM</string>
+    <string name="cd_brand_logo">Grandmaster Sight logo</string>
+    <string name="cd_master_toggle">Toggle chess hint arrows</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_forward">Navigate forward</string>
+    <string name="cd_reload">Reload page</string>
+    <string name="cd_rescan">Re-scan chess board</string>
+    <string name="cd_open_controls">Open Stockfish 19 engine controls</string>
+    <string name="cd_close_controls">Close engine controls</string>
+    <string name="search_depth">Search Depth</string>
+    <string name="move_time_limit">Move Time Limit</string>
+    <string name="final_move_only">Final Move Only (No Flicker)</string>
+    <string name="auto_move">Auto-Move</string>
+    <string name="auto_move_note">Plays best final move on board automatically</string>
+    <string name="premove_mode">Premove Mode</string>
+    <string name="premove_note">Queues predicted replies during opponent turn</string>
+    <string name="premove_limit">Premove Limit</string>
+    <string name="best_move_arrows">Best Move Arrows</string>
+    <string name="analyze_turn">Analyze Turn</string>
+    <string name="eval_tag_on_arrow">Eval Tag on Arrow</string>
+    <string name="arrow_opacity">Arrow Opacity</string>
+    <string name="rescan_label">Re-scan</string>
+    <string name="controls_label">Engine</string>
+    <string name="waiting_for_board">Waiting for chess board</string>
+    <string name="url_placeholder">Enter chess site URL or search…</string>
+    <string name="overlay_title">Screen Arrow Overlay</string>
+    <string name="overlay_subtitle_active">Floating arrows active over other apps</string>
+    <string name="overlay_subtitle_idle">Draw Stockfish 19 arrow hints over external chess apps</string>
+    <string name="overlay_permission_needed">Overlay permission required to draw over other apps</string>
+    <string name="overlay_start">Start Overlay</string>
+    <string name="overlay_stop">Stop Overlay</string>
+    <string name="overlay_grant_permission">Allow Overlay</string>
+    <string name="cd_toggle_overlay">Toggle floating arrow overlay</string>
+</resources>
